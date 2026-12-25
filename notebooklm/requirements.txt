@@ -1,0 +1,7 @@
+# NotebookLM Skill Dependencies
+# These will be installed in the skill's local .venv
+
+# Core browser automation with anti-detection
+# Browser installation is separate. Use setup_environment.py --browser only with explicit approval.
+# (Chrome is required, not Chromium, for cross-platform reliability)
+patchright==1.55.2

@@ -1,0 +1,4 @@
+interface:
+  display_name: "EAS Simulator"
+  short_description: "Paid EAS service. Run and drive your app on a remote iOS/Android simulator on EAS cloud, from the CLI or an agent, with a live browser preview"
+  default_prompt: "Use $eas-simulator within my approved scope and budget. Check installed tools first. Confirm the build and destination before uploading it. Keep diagnostics local unless I request a submission."
